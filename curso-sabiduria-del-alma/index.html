@@ -105,7 +105,9 @@ h2.title em{font-style:italic;color:var(--gold-deep);}
 
 /* ---------- MOVIMIENTOS ---------- */
 .move-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:52px;}
-.move{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:36px 30px;text-align:left;box-shadow:var(--sh-md);}
+.move{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:36px 30px;text-align:left;box-shadow:var(--sh-md);transition:transform .3s ease, border-color .3s ease, box-shadow .35s ease;}
+.move:hover{transform:translateY(-5px);border-color:#9b6fe0;
+  box-shadow:0 0 0 1.5px #9b6fe0, 0 0 16px rgba(138,94,203,.6), 0 0 38px rgba(138,94,203,.35), 0 0 60px rgba(201,162,78,.18), var(--sh-md);}
 .move .step{font-family:'Fraunces';font-style:italic;color:var(--gold-deep);font-size:.92rem;letter-spacing:.14em;text-transform:uppercase;}
 .move h3{font-size:1.7rem;color:var(--violet-deep);margin:8px 0 12px;}
 .move p{color:var(--muted);font-size:1.02rem;font-style:italic;font-family:'Fraunces';font-weight:400;}
